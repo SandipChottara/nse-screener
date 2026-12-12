@@ -1295,10 +1295,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 6.21,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 66.3,
-   "days_held": 63
+   "current": null,
+   "days_held": 64
   },
   {
    "date": "2026-10-12",
@@ -1314,10 +1314,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 8.34,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 6251.0,
-   "days_held": 60
+   "current": null,
+   "days_held": 61
   },
   {
    "date": "2026-10-12",
@@ -1614,10 +1614,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 4.9,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 1998.4,
-   "days_held": 56
+   "current": null,
+   "days_held": 57
   },
   {
    "date": "2026-10-16",
@@ -1726,10 +1726,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 10.41,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 2429.0,
-   "days_held": 51
+   "current": null,
+   "days_held": 52
   },
   {
    "date": "2026-10-21",
@@ -1946,10 +1946,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -4.49,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 371.55,
-   "days_held": 45
+   "current": null,
+   "days_held": 46
   },
   {
    "date": "2026-10-27",
@@ -1965,10 +1965,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 8.2,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 1255.6,
-   "days_held": 45
+   "current": null,
+   "days_held": 46
   },
   {
    "date": "2026-10-27",
@@ -2136,10 +2136,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 0.06,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 1873.1,
-   "days_held": 42
+   "current": null,
+   "days_held": 43
   },
   {
    "date": "2026-10-30",
@@ -2269,10 +2269,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 6.46,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 3212.3,
-   "days_held": 39
+   "current": null,
+   "days_held": 40
   },
   {
    "date": "2026-11-03",
@@ -2326,10 +2326,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 12.38,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 198.92,
-   "days_held": 38
+   "current": null,
+   "days_held": 39
   },
   {
    "date": "2026-11-03",
@@ -2478,10 +2478,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 9.0,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 339.0,
-   "days_held": 36
+   "current": null,
+   "days_held": 37
   },
   {
    "date": "2026-11-05",
@@ -2497,10 +2497,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 7.27,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 916.05,
-   "days_held": 36
+   "current": null,
+   "days_held": 37
   },
   {
    "date": "2026-11-05",
@@ -2516,10 +2516,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -1.16,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 2005.8,
-   "days_held": 36
+   "current": null,
+   "days_held": 37
   },
   {
    "date": "2026-11-05",
@@ -2592,10 +2592,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 7.84,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 4087.1,
-   "days_held": 35
+   "current": null,
+   "days_held": 36
   },
   {
    "date": "2026-11-06",
@@ -2630,10 +2630,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 5.82,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 370.7,
-   "days_held": 35
+   "current": null,
+   "days_held": 36
   },
   {
    "date": "2026-11-09",
@@ -2706,10 +2706,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 3.88,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 1650.6,
-   "days_held": 30
+   "current": null,
+   "days_held": 31
   },
   {
    "date": "2026-11-12",
@@ -2725,10 +2725,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 7.33,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 1434.3,
-   "days_held": 29
+   "current": null,
+   "days_held": 30
   },
   {
    "date": "2026-11-13",
@@ -2744,10 +2744,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 2.31,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 1858.9,
-   "days_held": 28
+   "current": null,
+   "days_held": 29
   },
   {
    "date": "2026-11-13",
@@ -2763,10 +2763,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 1.22,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 31460.0,
-   "days_held": 28
+   "current": null,
+   "days_held": 29
   },
   {
    "date": "2026-11-13",
@@ -2782,10 +2782,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 4.76,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 148.54,
-   "days_held": 28
+   "current": null,
+   "days_held": 29
   },
   {
    "date": "2026-11-13",
@@ -2801,10 +2801,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -0.94,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 4594.5,
-   "days_held": 28
+   "current": null,
+   "days_held": 29
   },
   {
    "date": "2026-11-13",
@@ -2839,10 +2839,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 0.35,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 5096.0,
-   "days_held": 25
+   "current": null,
+   "days_held": 26
   },
   {
    "date": "2026-11-16",
@@ -2858,10 +2858,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 8.95,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 8334.5,
-   "days_held": 25
+   "current": null,
+   "days_held": 26
   },
   {
    "date": "2026-11-16",
@@ -2915,10 +2915,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 9.55,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 2695.4,
-   "days_held": 24
+   "current": null,
+   "days_held": 25
   },
   {
    "date": "2026-11-17",
@@ -2934,10 +2934,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -0.79,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 233.23,
-   "days_held": 24
+   "current": null,
+   "days_held": 25
   },
   {
    "date": "2026-11-17",
@@ -3029,10 +3029,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -2.67,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 2627.0,
-   "days_held": 23
+   "current": null,
+   "days_held": 24
   },
   {
    "date": "2026-11-19",
@@ -3067,10 +3067,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -0.92,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 1124.6,
-   "days_held": 22
+   "current": null,
+   "days_held": 23
   },
   {
    "date": "2026-11-19",
@@ -3086,10 +3086,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 7.26,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 1739.6,
-   "days_held": 22
+   "current": null,
+   "days_held": 23
   },
   {
    "date": "2026-11-19",
@@ -3105,10 +3105,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 9.25,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 2319.5,
-   "days_held": 22
+   "current": null,
+   "days_held": 23
   },
   {
    "date": "2026-11-19",
@@ -3124,10 +3124,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -2.81,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 1376.8,
-   "days_held": 22
+   "current": null,
+   "days_held": 23
   },
   {
    "date": "2026-11-20",
@@ -3143,10 +3143,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -2.29,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 5428.5,
-   "days_held": 21
+   "current": null,
+   "days_held": 22
   },
   {
    "date": "2026-11-20",
@@ -3238,10 +3238,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 1.66,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 160.3,
-   "days_held": 17
+   "current": null,
+   "days_held": 18
   },
   {
    "date": "2026-11-24",
@@ -3257,10 +3257,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -2.16,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 13709.0,
-   "days_held": 17
+   "current": null,
+   "days_held": 18
   },
   {
    "date": "2026-11-24",
@@ -3295,10 +3295,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -1.86,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 1744.4,
-   "days_held": 17
+   "current": null,
+   "days_held": 18
   },
   {
    "date": "2026-11-25",
@@ -3352,10 +3352,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 4.75,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 401.0,
-   "days_held": 14
+   "current": null,
+   "days_held": 15
   },
   {
    "date": "2026-11-27",
@@ -3371,10 +3371,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 5.57,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 4048.5,
-   "days_held": 14
+   "current": null,
+   "days_held": 15
   },
   {
    "date": "2026-11-27",
@@ -3409,10 +3409,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 9.93,
+   "pnl_pct": null,
    "half_booked": true,
-   "current": 3361.6,
-   "days_held": 14
+   "current": null,
+   "days_held": 15
   },
   {
    "date": "2026-12-01",
@@ -3447,10 +3447,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 3.67,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 1223.3,
-   "days_held": 10
+   "current": null,
+   "days_held": 11
   },
   {
    "date": "2026-12-01",
@@ -3466,10 +3466,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -3.23,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 1307.0,
-   "days_held": 10
+   "current": null,
+   "days_held": 11
   },
   {
    "date": "2026-12-01",
@@ -3504,10 +3504,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -3.64,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 3613.0,
-   "days_held": 9
+   "current": null,
+   "days_held": 10
   },
   {
    "date": "2026-12-02",
@@ -3523,10 +3523,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -2.73,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 298.9,
-   "days_held": 9
+   "current": null,
+   "days_held": 10
   },
   {
    "date": "2026-12-02",
@@ -3542,10 +3542,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -1.73,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 14750.0,
-   "days_held": 9
+   "current": null,
+   "days_held": 10
   },
   {
    "date": "2026-12-02",
@@ -3612,10 +3612,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 1.65,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 1493.6,
-   "days_held": 8
+   "current": null,
+   "days_held": 9
   },
   {
    "date": "2026-12-04",
@@ -3650,10 +3650,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 6.26,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 51.2,
-   "days_held": 7
+   "current": null,
+   "days_held": 8
   },
   {
    "date": "2026-12-08",
@@ -3669,10 +3669,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -0.65,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 2647.4,
-   "days_held": 3
+   "current": null,
+   "days_held": 4
   },
   {
    "date": "2026-12-08",
@@ -3688,10 +3688,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -0.85,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 4432.7,
-   "days_held": 3
+   "current": null,
+   "days_held": 4
   },
   {
    "date": "2026-12-09",
@@ -3707,10 +3707,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -0.82,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 414.15,
-   "days_held": 2
+   "current": null,
+   "days_held": 3
   },
   {
    "date": "2026-12-09",
@@ -3726,10 +3726,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -1.5,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 4436.5,
-   "days_held": 2
+   "current": null,
+   "days_held": 3
   },
   {
    "date": "2026-12-10",
@@ -3745,10 +3745,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -2.44,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 157.09,
-   "days_held": 1
+   "current": null,
+   "days_held": 2
   },
   {
    "date": "2026-12-10",
@@ -3764,10 +3764,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -3.55,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 19955.0,
-   "days_held": 1
+   "current": null,
+   "days_held": 2
   },
   {
    "date": "2026-12-10",
@@ -3821,10 +3821,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 0.07,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 420.3,
-   "days_held": 1
+   "current": null,
+   "days_held": 2
   },
   {
    "date": "2026-12-10",
@@ -3840,10 +3840,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": -3.6,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 1446.9,
-   "days_held": 1
+   "current": null,
+   "days_held": 2
   },
   {
    "date": "2026-12-11",
@@ -3859,10 +3859,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 0.05,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 388.7,
-   "days_held": 0
+   "current": null,
+   "days_held": 1
   },
   {
    "date": "2026-12-11",
@@ -3878,10 +3878,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 0.0,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 21710.0,
-   "days_held": 0
+   "current": null,
+   "days_held": 1
   },
   {
    "date": "2026-12-11",
@@ -3897,10 +3897,10 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 0.05,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 911.85,
-   "days_held": 0
+   "current": null,
+   "days_held": 1
   },
   {
    "date": "2026-12-11",
@@ -3916,11 +3916,79 @@
    "exit_date": null,
    "exit_price": null,
    "exit_reason": null,
-   "pnl_pct": 0.02,
+   "pnl_pct": null,
    "half_booked": false,
-   "current": 423.55,
-   "days_held": 0
+   "current": null,
+   "days_held": 1
+  },
+  {
+   "date": "2026-12-12",
+   "category": "F&O",
+   "symbol": "JSWENERGY",
+   "side": "SHORT",
+   "entry": 478.3,
+   "sl": 497.43,
+   "t1": 440.04,
+   "t2": 420.9,
+   "score": 78.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false
+  },
+  {
+   "date": "2026-12-12",
+   "category": "F&O",
+   "symbol": "SBICARD",
+   "side": "SHORT",
+   "entry": 556.85,
+   "sl": 579.12,
+   "t1": 512.3,
+   "t2": 490.03,
+   "score": 78.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false
+  },
+  {
+   "date": "2026-12-12",
+   "category": "Swing",
+   "symbol": "PIDILITIND",
+   "side": "LONG",
+   "entry": 1599.8,
+   "sl": 1519.81,
+   "t1": 1759.78,
+   "t2": 1839.77,
+   "score": 88.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false
+  },
+  {
+   "date": "2026-12-12",
+   "category": "Swing",
+   "symbol": "HAL",
+   "side": "LONG",
+   "entry": 5475.0,
+   "sl": 5201.25,
+   "t1": 6022.5,
+   "t2": 6296.25,
+   "score": 81.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false
   }
  ],
- "updated_at": "2026-12-11 06:38 UTC"
+ "updated_at": "2026-12-12 06:35 UTC"
 }
