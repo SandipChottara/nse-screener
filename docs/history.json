@@ -1,99 +1,6 @@
 {
  "picks": [
   {
-   "date": "2026-09-24",
-   "category": "F&O",
-   "symbol": "AXISBANK",
-   "side": "SHORT",
-   "entry": 1186.5,
-   "sl": 1233.96,
-   "t1": 1091.58,
-   "t2": 1044.12,
-   "score": 85.0,
-   "status": "closed",
-   "exit_date": "2026-09-30",
-   "exit_price": 1233.96,
-   "exit_reason": "Stop Loss",
-   "pnl_pct": -4.0,
-   "half_booked": false,
-   "current": 1212.1,
-   "days_held": 5
-  },
-  {
-   "date": "2026-09-24",
-   "category": "F&O",
-   "symbol": "MFSL",
-   "side": "SHORT",
-   "entry": 1410.0,
-   "sl": 1466.4,
-   "t1": 1297.2,
-   "t2": 1240.8,
-   "score": 85.0,
-   "status": "closed",
-   "exit_date": "2026-10-22",
-   "exit_price": 1240.8,
-   "exit_reason": "Target 2",
-   "pnl_pct": 10.0,
-   "half_booked": true,
-   "current": 1255.0,
-   "days_held": 27
-  },
-  {
-   "date": "2026-09-24",
-   "category": "F&O",
-   "symbol": "POLICYBZR",
-   "side": "SHORT",
-   "entry": 1207.2,
-   "sl": 1255.49,
-   "t1": 1110.62,
-   "t2": 1062.34,
-   "score": 85.0,
-   "status": "closed",
-   "exit_date": "2026-09-24",
-   "exit_price": 1255.49,
-   "exit_reason": "Stop Loss",
-   "pnl_pct": -4.0,
-   "half_booked": false
-  },
-  {
-   "date": "2026-09-24",
-   "category": "Swing",
-   "symbol": "MCX",
-   "side": "LONG",
-   "entry": 3427.7,
-   "sl": 3256.31,
-   "t1": 3770.47,
-   "t2": 3941.85,
-   "score": 83.0,
-   "status": "closed",
-   "exit_date": "2026-09-28",
-   "exit_price": 3256.31,
-   "exit_reason": "Stop Loss",
-   "pnl_pct": -5.0,
-   "half_booked": false,
-   "current": 3324.9,
-   "days_held": 1
-  },
-  {
-   "date": "2026-09-24",
-   "category": "Swing",
-   "symbol": "LALPATHLAB",
-   "side": "LONG",
-   "entry": 1961.3,
-   "sl": 1863.23,
-   "t1": 2157.43,
-   "t2": 2255.49,
-   "score": 82.0,
-   "status": "closed",
-   "exit_date": "2026-10-15",
-   "exit_price": 1863.23,
-   "exit_reason": "Stop Loss",
-   "pnl_pct": -5.0,
-   "half_booked": false,
-   "current": 1938.0,
-   "days_held": 20
-  },
-  {
    "date": "2026-09-25",
    "category": "F&O",
    "symbol": "FORTIS",
@@ -649,7 +556,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 75
+   "days_held": 76
   },
   {
    "date": "2026-10-12",
@@ -668,7 +575,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 72
+   "days_held": 73
   },
   {
    "date": "2026-10-12",
@@ -968,7 +875,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 68
+   "days_held": 69
   },
   {
    "date": "2026-10-16",
@@ -1490,7 +1397,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 54
+   "days_held": 55
   },
   {
    "date": "2026-10-30",
@@ -1623,7 +1530,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 51
+   "days_held": 52
   },
   {
    "date": "2026-11-03",
@@ -1680,7 +1587,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 50
+   "days_held": 51
   },
   {
    "date": "2026-11-03",
@@ -1832,7 +1739,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 48
+   "days_held": 49
   },
   {
    "date": "2026-11-05",
@@ -1851,7 +1758,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 48
+   "days_held": 49
   },
   {
    "date": "2026-11-05",
@@ -1984,7 +1891,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 47
+   "days_held": 48
   },
   {
    "date": "2026-11-09",
@@ -2060,7 +1967,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 42
+   "days_held": 43
   },
   {
    "date": "2026-11-12",
@@ -2079,7 +1986,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 41
+   "days_held": 42
   },
   {
    "date": "2026-11-13",
@@ -2098,7 +2005,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 40
+   "days_held": 41
   },
   {
    "date": "2026-11-13",
@@ -2117,7 +2024,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 40
+   "days_held": 41
   },
   {
    "date": "2026-11-13",
@@ -2136,7 +2043,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 40
+   "days_held": 41
   },
   {
    "date": "2026-11-13",
@@ -2212,7 +2119,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 37
+   "days_held": 38
   },
   {
    "date": "2026-11-16",
@@ -2383,7 +2290,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 35
+   "days_held": 36
   },
   {
    "date": "2026-11-19",
@@ -2440,7 +2347,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 34
+   "days_held": 35
   },
   {
    "date": "2026-11-19",
@@ -2478,7 +2385,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 34
+   "days_held": 35
   },
   {
    "date": "2026-11-20",
@@ -2592,7 +2499,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 29
+   "days_held": 30
   },
   {
    "date": "2026-11-24",
@@ -2706,7 +2613,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 26
+   "days_held": 27
   },
   {
    "date": "2026-11-27",
@@ -2725,7 +2632,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 26
+   "days_held": 27
   },
   {
    "date": "2026-11-27",
@@ -2763,7 +2670,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 26
+   "days_held": 27
   },
   {
    "date": "2026-12-01",
@@ -2801,7 +2708,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 22
+   "days_held": 23
   },
   {
    "date": "2026-12-01",
@@ -2820,7 +2727,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 22
+   "days_held": 23
   },
   {
    "date": "2026-12-01",
@@ -2858,7 +2765,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 21
+   "days_held": 22
   },
   {
    "date": "2026-12-02",
@@ -2966,7 +2873,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 20
+   "days_held": 21
   },
   {
    "date": "2026-12-04",
@@ -3004,7 +2911,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 19
+   "days_held": 20
   },
   {
    "date": "2026-12-08",
@@ -3080,7 +2987,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 14
+   "days_held": 15
   },
   {
    "date": "2026-12-10",
@@ -3099,7 +3006,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 13
+   "days_held": 14
   },
   {
    "date": "2026-12-10",
@@ -3175,7 +3082,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 13
+   "days_held": 14
   },
   {
    "date": "2026-12-10",
@@ -3194,7 +3101,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 13
+   "days_held": 14
   },
   {
    "date": "2026-12-11",
@@ -3213,7 +3120,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 12
+   "days_held": 13
   },
   {
    "date": "2026-12-11",
@@ -3230,9 +3137,9 @@
    "exit_price": null,
    "exit_reason": null,
    "pnl_pct": null,
-   "half_booked": false,
+   "half_booked": true,
    "current": null,
-   "days_held": 12
+   "days_held": 13
   },
   {
    "date": "2026-12-11",
@@ -3251,7 +3158,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 12
+   "days_held": 13
   },
   {
    "date": "2026-12-11",
@@ -3306,7 +3213,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 11
+   "days_held": 12
   },
   {
    "date": "2026-12-12",
@@ -3325,7 +3232,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 11
+   "days_held": 12
   },
   {
    "date": "2026-12-12",
@@ -3344,7 +3251,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 11
+   "days_held": 12
   },
   {
    "date": "2026-12-15",
@@ -3363,7 +3270,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 8
+   "days_held": 9
   },
   {
    "date": "2026-12-15",
@@ -3416,7 +3323,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 8
+   "days_held": 9
   },
   {
    "date": "2026-12-15",
@@ -3435,7 +3342,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 8
+   "days_held": 9
   },
   {
    "date": "2026-12-16",
@@ -3454,7 +3361,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 7
+   "days_held": 8
   },
   {
    "date": "2026-12-16",
@@ -3492,7 +3399,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 7
+   "days_held": 8
   },
   {
    "date": "2026-12-16",
@@ -3511,7 +3418,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 7
+   "days_held": 8
   },
   {
    "date": "2026-12-16",
@@ -3530,7 +3437,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 7
+   "days_held": 8
   },
   {
    "date": "2026-12-17",
@@ -3583,7 +3490,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 6
+   "days_held": 7
   },
   {
    "date": "2026-12-17",
@@ -3602,7 +3509,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 6
+   "days_held": 7
   },
   {
    "date": "2026-12-18",
@@ -3638,7 +3545,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 5
+   "days_held": 6
   },
   {
    "date": "2026-12-18",
@@ -3657,7 +3564,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 5
+   "days_held": 6
   },
   {
    "date": "2026-12-21",
@@ -3676,7 +3583,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 2
+   "days_held": 3
   },
   {
    "date": "2026-12-21",
@@ -3695,7 +3602,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 2
+   "days_held": 3
   },
   {
    "date": "2026-12-22",
@@ -3714,7 +3621,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 1
+   "days_held": 2
   },
   {
    "date": "2026-12-23",
@@ -3733,7 +3640,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 0
+   "days_held": 1
   },
   {
    "date": "2026-12-23",
@@ -3752,7 +3659,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 0
+   "days_held": 1
   },
   {
    "date": "2026-12-23",
@@ -3771,8 +3678,84 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
+   "days_held": 1
+  },
+  {
+   "date": "2026-12-24",
+   "category": "F&O",
+   "symbol": "SRF",
+   "side": "SHORT",
+   "entry": 2488.9,
+   "sl": 2588.46,
+   "t1": 2289.79,
+   "t2": 2190.23,
+   "score": 80.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false,
+   "current": null,
+   "days_held": 0
+  },
+  {
+   "date": "2026-12-24",
+   "category": "F&O",
+   "symbol": "ICICILIFE",
+   "side": "SHORT",
+   "entry": 446.3,
+   "sl": 464.15,
+   "t1": 410.6,
+   "t2": 392.74,
+   "score": 78.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false,
+   "current": null,
+   "days_held": 0
+  },
+  {
+   "date": "2026-12-24",
+   "category": "Swing",
+   "symbol": "BOSCHLTD",
+   "side": "LONG",
+   "entry": 3270.0,
+   "sl": 3106.5,
+   "t1": 3597.0,
+   "t2": 3760.5,
+   "score": 83.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false,
+   "current": null,
+   "days_held": 0
+  },
+  {
+   "date": "2026-12-24",
+   "category": "Swing",
+   "symbol": "SYRMA",
+   "side": "LONG",
+   "entry": 1698.0,
+   "sl": 1613.1,
+   "t1": 1867.8,
+   "t2": 1952.7,
+   "score": 72.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false,
+   "current": null,
    "days_held": 0
   }
  ],
- "updated_at": "2026-12-23 19:38 UTC"
+ "updated_at": "2026-12-24 19:34 UTC"
 }
