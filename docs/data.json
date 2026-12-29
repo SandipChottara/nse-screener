@@ -1,26 +1,142 @@
 {
- "generated_at": "2026-12-28 23:25 UTC",
+ "generated_at": "2026-12-29 20:50 UTC",
  "universe_scanned": 500,
  "fno_universe": 218,
  "notes": [],
  "fno": [
   {
-   "symbol": "IOC",
-   "cmp": 146.69,
-   "chg": 0.38,
+   "symbol": "SONACOMS",
+   "cmp": 1005.0,
+   "chg": 3.19,
+   "score": 98.0,
+   "signal": "🟢 PRIORITY BUY",
+   "rsi": 63.6,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 954.75,
+   "t1": 1105.5,
+   "t2": 1155.75,
+   "why": [
+    "F&O flow: Bullish",
+    "Long buildup — price up AND open interest rising together",
+    "Confidence: MEDIUM-HIGH",
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 64 — in the healthy entry zone"
+   ],
+   "action": "🟢 STRONG BUY",
+   "confidence": "⭐⭐ MEDIUM-HIGH",
+   "trend": "✅ BULLISH",
+   "buildup": true
+  },
+  {
+   "symbol": "BANKBARODA",
+   "cmp": 295.0,
+   "chg": 0.17,
    "score": 68.0,
    "signal": "🔵 WATCHLIST BUY",
-   "rsi": 56.2,
+   "rsi": 58.4,
    "pattern": "📉→📈 EMA Pullback",
-   "sl": 139.36,
-   "t1": 161.36,
-   "t2": 168.69,
+   "sl": 280.25,
+   "t1": 324.5,
+   "t2": 339.25,
    "why": [
     "F&O flow: Bullish",
     "Confidence: MEDIUM",
     "Chart pattern: 📉→📈 EMA Pullback",
     "Trend: Strong Uptrend ↑↑",
-    "RSI 56 — in the healthy entry zone"
+    "RSI 58 — in the healthy entry zone"
+   ],
+   "action": "🔵 BUY",
+   "confidence": "⭐⭐ MEDIUM",
+   "trend": "✅ BULLISH",
+   "buildup": false
+  },
+  {
+   "symbol": "EICHERMOT",
+   "cmp": 8439.5,
+   "chg": 1.25,
+   "score": 68.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 64.3,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 8017.52,
+   "t1": 9283.45,
+   "t2": 9705.42,
+   "why": [
+    "F&O flow: Bullish",
+    "Confidence: MEDIUM",
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 64 — in the healthy entry zone"
+   ],
+   "action": "🔵 BUY",
+   "confidence": "⭐⭐ MEDIUM",
+   "trend": "✅ BULLISH",
+   "buildup": false
+  },
+  {
+   "symbol": "IOC",
+   "cmp": 146.98,
+   "chg": 0.2,
+   "score": 68.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 56.8,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 139.63,
+   "t1": 161.68,
+   "t2": 169.03,
+   "why": [
+    "F&O flow: Bullish",
+    "Confidence: MEDIUM",
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 57 — in the healthy entry zone"
+   ],
+   "action": "🔵 BUY",
+   "confidence": "⭐⭐ MEDIUM",
+   "trend": "✅ BULLISH",
+   "buildup": false
+  },
+  {
+   "symbol": "MANKIND",
+   "cmp": 2840.8,
+   "chg": 1.1,
+   "score": 68.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 64.7,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 2698.76,
+   "t1": 3124.88,
+   "t2": 3266.92,
+   "why": [
+    "F&O flow: Bullish",
+    "Confidence: MEDIUM",
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 65 — in the healthy entry zone"
+   ],
+   "action": "🔵 BUY",
+   "confidence": "⭐⭐ MEDIUM",
+   "trend": "✅ BULLISH",
+   "buildup": false
+  },
+  {
+   "symbol": "MARICO",
+   "cmp": 958.4,
+   "chg": 0.88,
+   "score": 68.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 58.5,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 910.48,
+   "t1": 1054.24,
+   "t2": 1102.16,
+   "why": [
+    "F&O flow: Bullish",
+    "Confidence: MEDIUM",
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 58 — in the healthy entry zone"
    ],
    "action": "🔵 BUY",
    "confidence": "⭐⭐ MEDIUM",
@@ -30,19 +146,19 @@
  ],
  "fno_short": [
   {
-   "symbol": "ASTRAL",
-   "cmp": 1132.0,
-   "chg": -3.06,
-   "score": 85.0,
+   "symbol": "JUBLFOOD",
+   "cmp": 411.0,
+   "chg": -0.35,
+   "score": 83.0,
    "signal": "🔴 SKIP",
-   "rsi": 24.9,
-   "pattern": "📉 Lower Highs",
-   "sl": 1177.28,
-   "t1": 1041.44,
-   "t2": 996.16,
+   "rsi": 42.8,
+   "pattern": "📈→📉 EMA Rejection",
+   "sl": 427.44,
+   "t1": 378.12,
+   "t2": 361.68,
    "why": [
     "Trend: Downtrend ↓",
-    "RSI 25 — weak momentum"
+    "RSI 43 — in the healthy entry zone"
    ],
    "action": "🔻 STRONG SHORT",
    "confidence": "⭐⭐⭐ HIGH",
@@ -50,96 +166,36 @@
    "side": "short"
   },
   {
-   "symbol": "SAGILITY",
-   "cmp": 40.68,
-   "chg": -4.66,
-   "score": 80.0,
+   "symbol": "IDEA",
+   "cmp": 10.74,
+   "chg": -0.83,
+   "score": 74.0,
    "signal": "🔴 SKIP",
-   "rsi": 30.8,
-   "pattern": "📉 Lower Highs",
-   "sl": 42.31,
-   "t1": 37.43,
-   "t2": 35.8,
-   "why": [
-    "Trend: Downtrend ↓",
-    "RSI 31 — weak momentum"
-   ],
-   "action": "🔻 STRONG SHORT",
-   "confidence": "⭐⭐⭐ HIGH",
-   "trend": "❌ STRONGLY BEARISH",
-   "side": "short"
-  },
-  {
-   "symbol": "PAGEIND",
-   "cmp": 29500.0,
-   "chg": -0.34,
-   "score": 79.0,
-   "signal": "🔴 SKIP",
-   "rsi": 29.0,
-   "pattern": "📉 Lower Highs",
-   "sl": 30680.0,
-   "t1": 27140.0,
-   "t2": 25960.0,
-   "why": [
-    "Trend: Downtrend ↓",
-    "RSI 29 — weak momentum"
-   ],
-   "action": "🔻 STRONG SHORT",
-   "confidence": "⭐⭐⭐ HIGH",
-   "trend": "❌ STRONGLY BEARISH",
-   "side": "short"
-  },
-  {
-   "symbol": "UNITDSPR",
-   "cmp": 1335.8,
-   "chg": -3.95,
-   "score": 75.0,
-   "signal": "🔴 SKIP",
-   "rsi": 31.8,
-   "pattern": "📉 Lower Highs",
-   "sl": 1389.23,
-   "t1": 1228.94,
-   "t2": 1175.5,
-   "why": [
-    "Trend: Downtrend ↓",
-    "RSI 32 — weak momentum"
-   ],
-   "action": "🔽 SHORT",
-   "confidence": "⭐⭐ MEDIUM",
-   "trend": "❌ BEARISH",
-   "side": "short"
-  },
-  {
-   "symbol": "TIINDIA",
-   "cmp": 1985.7,
-   "chg": -1.41,
-   "score": 72.0,
-   "signal": "🔴 SKIP",
-   "rsi": 27.5,
-   "pattern": "📉 Lower Highs",
-   "sl": 2065.13,
-   "t1": 1826.84,
-   "t2": 1747.42,
+   "rsi": 27.8,
+   "pattern": "🐻 Bear Flag",
+   "sl": 11.17,
+   "t1": 9.88,
+   "t2": 9.45,
    "why": [
     "Trend: Downtrend ↓",
     "RSI 28 — weak momentum"
    ],
    "action": "🔽 SHORT",
    "confidence": "⭐⭐ MEDIUM",
-   "trend": "❌ BEARISH",
+   "trend": "❌ STRONGLY BEARISH",
    "side": "short"
   },
   {
-   "symbol": "CGPOWER",
-   "cmp": 777.9,
-   "chg": -1.53,
-   "score": 70.0,
+   "symbol": "IRFC",
+   "cmp": 76.79,
+   "chg": -0.32,
+   "score": 72.0,
    "signal": "🔴 SKIP",
-   "rsi": 39.8,
+   "rsi": 39.5,
    "pattern": "📈→📉 EMA Rejection",
-   "sl": 809.02,
-   "t1": 715.67,
-   "t2": 684.55,
+   "sl": 79.86,
+   "t1": 70.65,
+   "t2": 67.58,
    "why": [
     "Trend: Downtrend ↓",
     "RSI 40 — weak momentum"
@@ -150,60 +206,19 @@
    "side": "short"
   },
   {
-   "symbol": "AMBUJACEM",
-   "cmp": 327.9,
-   "chg": -0.64,
-   "score": 69.0,
+   "symbol": "SAGILITY",
+   "cmp": 40.0,
+   "chg": -1.67,
+   "score": 72.0,
    "signal": "🔴 SKIP",
-   "rsi": 28.2,
-   "pattern": "No Pattern",
-   "sl": 341.02,
-   "t1": 301.67,
-   "t2": 288.55,
-   "why": [
-    "Chart pattern: 📈 Higher Lows",
-    "Trend: Downtrend ↓",
-    "RSI 28 — weak momentum"
-   ],
-   "action": "🔽 SHORT",
-   "confidence": "⭐⭐ MEDIUM",
-   "trend": "❌ STRONGLY BEARISH",
-   "side": "short"
-  },
-  {
-   "symbol": "SHREECEM",
-   "cmp": 21995.0,
-   "chg": -1.28,
-   "score": 69.0,
-   "signal": "🔴 SKIP",
-   "rsi": 27.7,
-   "pattern": "No Pattern",
-   "sl": 22874.8,
-   "t1": 20235.4,
-   "t2": 19355.6,
-   "why": [
-    "Trend: Downtrend ↓",
-    "RSI 28 — weak momentum"
-   ],
-   "action": "🔽 SHORT",
-   "confidence": "⭐⭐ MEDIUM",
-   "trend": "❌ STRONGLY BEARISH",
-   "side": "short"
-  },
-  {
-   "symbol": "COLPAL",
-   "cmp": 1598.2,
-   "chg": -1.04,
-   "score": 67.0,
-   "signal": "🔴 SKIP",
-   "rsi": 33.3,
+   "rsi": 28.6,
    "pattern": "📉 Lower Highs",
-   "sl": 1662.13,
-   "t1": 1470.34,
-   "t2": 1406.42,
+   "sl": 41.6,
+   "t1": 36.8,
+   "t2": 35.2,
    "why": [
     "Trend: Downtrend ↓",
-    "RSI 33 — weak momentum"
+    "RSI 29 — weak momentum"
    ],
    "action": "🔽 SHORT",
    "confidence": "⭐⭐ MEDIUM",
@@ -213,66 +228,203 @@
  ],
  "tier_a": [
   {
-   "symbol": "BOSCHLTD",
-   "cmp": 2900.0,
-   "chg": -11.31,
-   "score": 85.0,
-   "signal": "🟢 PRIORITY BUY",
-   "rsi": 55.4,
-   "pattern": "📈 Higher Lows",
-   "sl": 2755.0,
-   "t1": 3190.0,
-   "t2": 3335.0,
-   "why": [
-    "Chart pattern: 📈 Higher Lows",
-    "Trend: Strong Uptrend ↑↑",
-    "RSI 55 — in the healthy entry zone",
-    "ROE 15% — passed the quality gate",
-    "P/E 58 vs 5-year average 41 — richer than usual",
-    "Market cap Rs 138,101 Cr",
-    "Trades ~Rs 538 Cr/day — liquid enough to exit"
-   ],
-   "roe": 14.57,
-   "buildup": false
-  },
-  {
-   "symbol": "SHRIPISTON",
-   "cmp": 4530.1,
-   "chg": 0.58,
+   "symbol": "ALKEM",
+   "cmp": 5319.0,
+   "chg": 0.82,
    "score": 70.0,
    "signal": "🔵 WATCHLIST BUY",
-   "rsi": 56.7,
+   "rsi": 57.0,
    "pattern": "📉→📈 EMA Pullback",
-   "sl": 4303.6,
-   "t1": 4983.11,
-   "t2": 5209.62,
+   "sl": 5053.05,
+   "t1": 5850.9,
+   "t2": 6116.85,
    "why": [
     "Chart pattern: 📉→📈 EMA Pullback",
     "Trend: Strong Uptrend ↑↑",
     "RSI 57 — in the healthy entry zone",
+    "ROE 19% — passed the quality gate",
+    "P/E 27 vs its own 5-year average of 29 — cheaper than usual",
+    "Market cap Rs 62,054 Cr",
+    "Trades ~Rs 62 Cr/day — liquid enough to exit"
+   ],
+   "roe": 18.89,
+   "buildup": false
+  },
+  {
+   "symbol": "ENDURANCE",
+   "cmp": 3000.5,
+   "chg": 5.03,
+   "score": 70.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 66.4,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 2850.48,
+   "t1": 3300.55,
+   "t2": 3450.58,
+   "why": [
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "ROE 15% — passed the quality gate",
+    "P/E 40 vs its own 5-year average of 42 — cheaper than usual",
+    "Market cap Rs 39,144 Cr",
+    "Trades ~Rs 89 Cr/day — liquid enough to exit"
+   ],
+   "roe": 14.87,
+   "buildup": false
+  },
+  {
+   "symbol": "SHRIPISTON",
+   "cmp": 4624.4,
+   "chg": 2.08,
+   "score": 70.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 60.6,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 4393.18,
+   "t1": 5086.84,
+   "t2": 5318.06,
+   "why": [
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 61 — in the healthy entry zone",
     "ROE 21% — passed the quality gate",
     "P/E 36 vs 5-year average 18 — richer than usual",
     "Market cap Rs 21,045 Cr",
-    "Trades ~Rs 55 Cr/day — liquid enough to exit"
+    "Trades ~Rs 57 Cr/day — liquid enough to exit"
    ],
    "roe": 21.36,
    "buildup": false
   },
   {
-   "symbol": "MRF",
-   "cmp": 130485.0,
-   "chg": 0.06,
+   "symbol": "UNOMINDA",
+   "cmp": 1390.0,
+   "chg": 4.12,
+   "score": 69.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 53.9,
+   "pattern": "📈 Higher Lows",
+   "sl": 1320.5,
+   "t1": 1529.0,
+   "t2": 1598.5,
+   "why": [
+    "Chart pattern: 📈 Higher Lows",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 54 — in the healthy entry zone",
+    "ROE 19% — passed the quality gate",
+    "P/E 59 vs its own 5-year average of 60 — cheaper than usual",
+    "Market cap Rs 72,166 Cr",
+    "Trades ~Rs 122 Cr/day — liquid enough to exit"
+   ],
+   "roe": 19.33,
+   "buildup": false
+  },
+  {
+   "symbol": "CPPLUS",
+   "cmp": 4413.4,
+   "chg": 0.45,
    "score": 68.0,
    "signal": "🔵 WATCHLIST BUY",
-   "rsi": 55.8,
+   "rsi": 55.4,
    "pattern": "📉→📈 EMA Pullback",
-   "sl": 123960.75,
-   "t1": 143533.5,
-   "t2": 150057.75,
+   "sl": 4192.73,
+   "t1": 4854.74,
+   "t2": 5075.41,
    "why": [
     "Chart pattern: 📉→📈 EMA Pullback",
     "Trend: Strong Uptrend ↑↑",
-    "RSI 56 — in the healthy entry zone",
+    "RSI 55 — in the healthy entry zone",
+    "ROE 25% — passed the quality gate",
+    "P/E 92 vs its own 5-year average of 96 — cheaper than usual",
+    "Market cap Rs 43,826 Cr",
+    "Trades ~Rs 82 Cr/day — liquid enough to exit"
+   ],
+   "roe": 25.41,
+   "buildup": false
+  },
+  {
+   "symbol": "EICHERMOT",
+   "cmp": 8439.5,
+   "chg": 1.25,
+   "score": 68.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 64.3,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 8017.52,
+   "t1": 9283.45,
+   "t2": 9705.42,
+   "why": [
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 64 — in the healthy entry zone",
+    "ROE 24% — passed the quality gate",
+    "P/E 36 vs 5-year average 35 — richer than usual",
+    "Market cap Rs 209,474 Cr",
+    "Trades ~Rs 365 Cr/day — liquid enough to exit"
+   ],
+   "roe": 23.96,
+   "buildup": false
+  },
+  {
+   "symbol": "MANKIND",
+   "cmp": 2840.8,
+   "chg": 1.1,
+   "score": 68.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 64.7,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 2698.76,
+   "t1": 3124.88,
+   "t2": 3266.92,
+   "why": [
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 65 — in the healthy entry zone",
+    "ROE 13% — passed the quality gate",
+    "P/E 45 vs its own 5-year average of 50 — cheaper than usual",
+    "Market cap Rs 96,153 Cr",
+    "Trades ~Rs 117 Cr/day — liquid enough to exit"
+   ],
+   "roe": 13.14,
+   "buildup": false
+  },
+  {
+   "symbol": "MARICO",
+   "cmp": 958.4,
+   "chg": 0.88,
+   "score": 68.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 58.5,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 910.48,
+   "t1": 1054.24,
+   "t2": 1102.16,
+   "why": [
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 58 — in the healthy entry zone",
+    "ROE 43% — passed the quality gate",
+    "P/E 56 vs 5-year average 54 — richer than usual",
+    "Market cap Rs 105,838 Cr",
+    "Trades ~Rs 170 Cr/day — liquid enough to exit"
+   ],
+   "roe": 42.82,
+   "buildup": false
+  },
+  {
+   "symbol": "MRF",
+   "cmp": 131390.0,
+   "chg": 0.69,
+   "score": 68.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 59.1,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 124820.5,
+   "t1": 144529.0,
+   "t2": 151098.5,
+   "why": [
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 59 — in the healthy entry zone",
     "ROE 13% — passed the quality gate",
     "P/E 22 vs its own 5-year average of 32 — cheaper than usual",
     "Market cap Rs 55,112 Cr",
@@ -282,237 +434,130 @@
    "buildup": false
   },
   {
-   "symbol": "ENDURANCE",
-   "cmp": 2856.7,
-   "chg": -1.85,
+   "symbol": "BSE",
+   "cmp": 4222.5,
+   "chg": -0.67,
    "score": 67.0,
    "signal": "🔵 WATCHLIST BUY",
-   "rsi": 59.0,
+   "rsi": 60.0,
    "pattern": "🏁 Bull Flag",
-   "sl": 2713.86,
-   "t1": 3142.37,
-   "t2": 3285.2,
+   "sl": 4011.38,
+   "t1": 4644.75,
+   "t2": 4855.88,
    "why": [
     "Chart pattern: 🏁 Bull Flag",
-    "Trend: Strong Uptrend ↑↑",
-    "RSI 59 — in the healthy entry zone",
-    "ROE 15% — passed the quality gate",
-    "P/E 40 vs its own 5-year average of 42 — cheaper than usual",
-    "Market cap Rs 39,144 Cr",
-    "Trades ~Rs 85 Cr/day — liquid enough to exit"
-   ],
-   "roe": 14.87,
-   "buildup": false
-  },
-  {
-   "symbol": "SUNPHARMA",
-   "cmp": 2130.5,
-   "chg": -1.09,
-   "score": 67.0,
-   "signal": "🔵 WATCHLIST BUY",
-   "rsi": 69.7,
-   "pattern": "🏁 Bull Flag",
-   "sl": 2023.98,
-   "t1": 2343.55,
-   "t2": 2450.07,
-   "why": [
-    "Chart pattern: 🏁 Bull Flag",
-    "Trend: Strong Uptrend ↑↑",
-    "ROE 16% — passed the quality gate",
-    "P/E 36 vs 5-year average 34 — richer than usual",
-    "Market cap Rs 455,634 Cr",
-    "Trades ~Rs 597 Cr/day — liquid enough to exit"
-   ],
-   "roe": 15.95,
-   "buildup": false
-  },
-  {
-   "symbol": "ZYDUSLIFE",
-   "cmp": 1310.2,
-   "chg": -1.6,
-   "score": 67.0,
-   "signal": "🔵 WATCHLIST BUY",
-   "rsi": 63.9,
-   "pattern": "🏁 Bull Flag",
-   "sl": 1244.69,
-   "t1": 1441.22,
-   "t2": 1506.73,
-   "why": [
-    "Chart pattern: 🏁 Bull Flag",
-    "Trend: Strong Uptrend ↑↑",
-    "RSI 64 — in the healthy entry zone",
-    "ROE 21% — passed the quality gate",
-    "P/E 23 vs 5-year average 21 — richer than usual",
-    "Market cap Rs 111,720 Cr",
-    "Trades ~Rs 177 Cr/day — liquid enough to exit"
-   ],
-   "roe": 21.25,
-   "buildup": false
-  },
-  {
-   "symbol": "MEDANTA",
-   "cmp": 1563.7,
-   "chg": -1.16,
-   "score": 65.0,
-   "signal": "🔵 WATCHLIST BUY",
-   "rsi": 60.3,
-   "pattern": "📈 Higher Lows",
-   "sl": 1485.52,
-   "t1": 1720.07,
-   "t2": 1798.26,
-   "why": [
-    "Chart pattern: 📈 Higher Lows",
     "Trend: Strong Uptrend ↑↑",
     "RSI 60 — in the healthy entry zone",
-    "ROE 15% — passed the quality gate",
-    "P/E 69 vs 5-year average 62 — richer than usual",
-    "Market cap Rs 39,519 Cr",
-    "Trades ~Rs 58 Cr/day — liquid enough to exit"
+    "ROE 46% — passed the quality gate",
+    "P/E 49 vs its own 5-year average of 60 — cheaper than usual",
+    "Market cap Rs 139,080 Cr",
+    "Trades ~Rs 1,490 Cr/day — liquid enough to exit"
    ],
-   "roe": 15.17,
-   "buildup": false
-  },
-  {
-   "symbol": "NEULANDLAB",
-   "cmp": 23675.0,
-   "chg": -0.8,
-   "score": 65.0,
-   "signal": "🔵 WATCHLIST BUY",
-   "rsi": 67.3,
-   "pattern": "📈 Higher Lows",
-   "sl": 22491.25,
-   "t1": 26042.5,
-   "t2": 27226.25,
-   "why": [
-    "Chart pattern: 📈 Higher Lows",
-    "Trend: Strong Uptrend ↑↑",
-    "ROE 21% — passed the quality gate",
-    "P/E 58 vs 5-year average 29 — richer than usual",
-    "Market cap Rs 29,073 Cr",
-    "Trades ~Rs 102 Cr/day — liquid enough to exit"
-   ],
-   "roe": 21.25,
-   "buildup": false
-  },
-  {
-   "symbol": "ANTHEM",
-   "cmp": 1068.2,
-   "chg": -0.26,
-   "score": 63.0,
-   "signal": "🔵 WATCHLIST BUY",
-   "rsi": 62.1,
-   "pattern": "📈 Higher Lows",
-   "sl": 1014.79,
-   "t1": 1175.02,
-   "t2": 1228.43,
-   "why": [
-    "Chart pattern: 📈 Higher Lows",
-    "Trend: Strong Uptrend ↑↑",
-    "RSI 62 — in the healthy entry zone",
-    "ROE 22% — passed the quality gate",
-    "P/E 89 vs 5-year average 77 — richer than usual",
-    "Market cap Rs 52,607 Cr",
-    "Trades ~Rs 120 Cr/day — liquid enough to exit"
-   ],
-   "roe": 22.28,
-   "buildup": false
-  },
-  {
-   "symbol": "DIVISLAB",
-   "cmp": 12929.0,
-   "chg": 0.33,
-   "score": 63.0,
-   "signal": "🔵 WATCHLIST BUY",
-   "rsi": 68.6,
-   "pattern": "📈 Higher Lows",
-   "sl": 12282.55,
-   "t1": 14221.9,
-   "t2": 14868.35,
-   "why": [
-    "Chart pattern: 📈 Higher Lows",
-    "Trend: Strong Uptrend ↑↑",
-    "ROE 17% — passed the quality gate",
-    "P/E 81 vs 5-year average 67 — richer than usual",
-    "Market cap Rs 241,576 Cr",
-    "Trades ~Rs 697 Cr/day — liquid enough to exit"
-   ],
-   "roe": 16.53,
+   "roe": 46.05,
    "buildup": false
   }
  ],
  "tier_b": [
   {
-   "symbol": "BOSCHLTD",
-   "cmp": 2900.0,
-   "chg": -11.31,
-   "score": 85.0,
-   "signal": "🟢 PRIORITY BUY",
-   "rsi": 55.4,
-   "pattern": "📈 Higher Lows",
-   "sl": 2755.0,
-   "t1": 3190.0,
-   "t2": 3335.0,
-   "why": [
-    "Chart pattern: 📈 Higher Lows",
-    "Trend: Strong Uptrend ↑↑",
-    "RSI 55 — in the healthy entry zone",
-    "ROE 15% — passed the quality gate",
-    "P/E 58 vs 5-year average 41 — richer than usual",
-    "Market cap Rs 138,101 Cr",
-    "Trades ~Rs 538 Cr/day — liquid enough to exit",
-    "Ranked on fundamentals (47/100) weighted 65%, technicals (85/100) 35%"
-   ],
-   "blended": 60.07,
-   "fund": 46.65,
-   "roe": 14.57,
-   "pe": 58.44,
-   "pe5y": 41.47
-  },
-  {
    "symbol": "ENRIN",
-   "cmp": 3320.2,
-   "chg": -1.8,
-   "score": 27.0,
-   "signal": "🔴 SKIP",
-   "rsi": 52.5,
-   "pattern": "No Pattern",
-   "sl": 3154.19,
-   "t1": 3652.22,
-   "t2": 3818.23,
+   "cmp": 3336.9,
+   "chg": 0.5,
+   "score": 52.0,
+   "signal": "🟡 WEAK",
+   "rsi": 53.7,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 3170.06,
+   "t1": 3670.59,
+   "t2": 3837.44,
    "why": [
-    "Trend: Medium Uptrend ↑",
-    "RSI 52 — in the healthy entry zone",
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 54 — in the healthy entry zone",
     "ROE 50% — passed the quality gate",
     "P/E 73 vs its own 5-year average of 87 — cheaper than usual",
     "Market cap Rs 110,956 Cr",
-    "Trades ~Rs 212 Cr/day — liquid enough to exit",
-    "Ranked on fundamentals (78/100) weighted 65%, technicals (27/100) 35%"
+    "Trades ~Rs 195 Cr/day — liquid enough to exit",
+    "Ranked on fundamentals (78/100) weighted 65%, technicals (52/100) 35%"
    ],
-   "blended": 60.04,
+   "blended": 68.79,
    "fund": 77.82,
    "roe": 50.47,
    "pe": 72.69,
    "pe5y": 86.67
   },
   {
-   "symbol": "SHRIPISTON",
-   "cmp": 4530.1,
-   "chg": 0.58,
+   "symbol": "BSE",
+   "cmp": 4222.5,
+   "chg": -0.67,
+   "score": 67.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 60.0,
+   "pattern": "🏁 Bull Flag",
+   "sl": 4011.38,
+   "t1": 4644.75,
+   "t2": 4855.88,
+   "why": [
+    "Chart pattern: 🏁 Bull Flag",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 60 — in the healthy entry zone",
+    "ROE 46% — passed the quality gate",
+    "P/E 49 vs its own 5-year average of 60 — cheaper than usual",
+    "Market cap Rs 139,080 Cr",
+    "Trades ~Rs 1,490 Cr/day — liquid enough to exit",
+    "Ranked on fundamentals (50/100) weighted 65%, technicals (67/100) 35%"
+   ],
+   "blended": 55.77,
+   "fund": 49.73,
+   "roe": 46.05,
+   "pe": 49.12,
+   "pe5y": 59.68
+  },
+  {
+   "symbol": "ALKEM",
+   "cmp": 5319.0,
+   "chg": 0.82,
    "score": 70.0,
    "signal": "🔵 WATCHLIST BUY",
-   "rsi": 56.7,
+   "rsi": 57.0,
    "pattern": "📉→📈 EMA Pullback",
-   "sl": 4303.6,
-   "t1": 4983.11,
-   "t2": 5209.62,
+   "sl": 5053.05,
+   "t1": 5850.9,
+   "t2": 6116.85,
    "why": [
     "Chart pattern: 📉→📈 EMA Pullback",
     "Trend: Strong Uptrend ↑↑",
     "RSI 57 — in the healthy entry zone",
+    "ROE 19% — passed the quality gate",
+    "P/E 27 vs its own 5-year average of 29 — cheaper than usual",
+    "Market cap Rs 62,054 Cr",
+    "Trades ~Rs 62 Cr/day — liquid enough to exit",
+    "Ranked on fundamentals (47/100) weighted 65%, technicals (70/100) 35%"
+   ],
+   "blended": 54.97,
+   "fund": 46.87,
+   "roe": 18.89,
+   "pe": 27.3,
+   "pe5y": 29.06
+  },
+  {
+   "symbol": "SHRIPISTON",
+   "cmp": 4624.4,
+   "chg": 2.08,
+   "score": 70.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 60.6,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 4393.18,
+   "t1": 5086.84,
+   "t2": 5318.06,
+   "why": [
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 61 — in the healthy entry zone",
     "ROE 21% — passed the quality gate",
     "P/E 36 vs 5-year average 18 — richer than usual",
     "Market cap Rs 21,045 Cr",
-    "Trades ~Rs 55 Cr/day — liquid enough to exit",
+    "Trades ~Rs 57 Cr/day — liquid enough to exit",
     "Ranked on fundamentals (47/100) weighted 65%, technicals (70/100) 35%"
    ],
    "blended": 54.92,
@@ -522,20 +567,154 @@
    "pe5y": 17.68
   },
   {
-   "symbol": "MRF",
-   "cmp": 130485.0,
-   "chg": 0.06,
-   "score": 68.0,
+   "symbol": "ENDURANCE",
+   "cmp": 3000.5,
+   "chg": 5.03,
+   "score": 70.0,
    "signal": "🔵 WATCHLIST BUY",
-   "rsi": 55.8,
+   "rsi": 66.4,
    "pattern": "📉→📈 EMA Pullback",
-   "sl": 123960.75,
-   "t1": 143533.5,
-   "t2": 150057.75,
+   "sl": 2850.48,
+   "t1": 3300.55,
+   "t2": 3450.58,
    "why": [
     "Chart pattern: 📉→📈 EMA Pullback",
     "Trend: Strong Uptrend ↑↑",
-    "RSI 56 — in the healthy entry zone",
+    "ROE 15% — passed the quality gate",
+    "P/E 40 vs its own 5-year average of 42 — cheaper than usual",
+    "Market cap Rs 39,144 Cr",
+    "Trades ~Rs 89 Cr/day — liquid enough to exit",
+    "Ranked on fundamentals (47/100) weighted 65%, technicals (70/100) 35%"
+   ],
+   "blended": 54.86,
+   "fund": 46.7,
+   "roe": 14.87,
+   "pe": 39.76,
+   "pe5y": 42.36
+  },
+  {
+   "symbol": "MARICO",
+   "cmp": 958.4,
+   "chg": 0.88,
+   "score": 68.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 58.5,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 910.48,
+   "t1": 1054.24,
+   "t2": 1102.16,
+   "why": [
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 58 — in the healthy entry zone",
+    "ROE 43% — passed the quality gate",
+    "P/E 56 vs 5-year average 54 — richer than usual",
+    "Market cap Rs 105,838 Cr",
+    "Trades ~Rs 170 Cr/day — liquid enough to exit",
+    "Ranked on fundamentals (48/100) weighted 65%, technicals (68/100) 35%"
+   ],
+   "blended": 54.81,
+   "fund": 47.71,
+   "roe": 42.82,
+   "pe": 56.06,
+   "pe5y": 54.49
+  },
+  {
+   "symbol": "CPPLUS",
+   "cmp": 4413.4,
+   "chg": 0.45,
+   "score": 68.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 55.4,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 4192.73,
+   "t1": 4854.74,
+   "t2": 5075.41,
+   "why": [
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 55 — in the healthy entry zone",
+    "ROE 25% — passed the quality gate",
+    "P/E 92 vs its own 5-year average of 96 — cheaper than usual",
+    "Market cap Rs 43,826 Cr",
+    "Trades ~Rs 82 Cr/day — liquid enough to exit",
+    "Ranked on fundamentals (47/100) weighted 65%, technicals (68/100) 35%"
+   ],
+   "blended": 54.63,
+   "fund": 47.43,
+   "roe": 25.41,
+   "pe": 91.82,
+   "pe5y": 95.53
+  },
+  {
+   "symbol": "UNOMINDA",
+   "cmp": 1390.0,
+   "chg": 4.12,
+   "score": 69.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 53.9,
+   "pattern": "📈 Higher Lows",
+   "sl": 1320.5,
+   "t1": 1529.0,
+   "t2": 1598.5,
+   "why": [
+    "Chart pattern: 📈 Higher Lows",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 54 — in the healthy entry zone",
+    "ROE 19% — passed the quality gate",
+    "P/E 59 vs its own 5-year average of 60 — cheaper than usual",
+    "Market cap Rs 72,166 Cr",
+    "Trades ~Rs 122 Cr/day — liquid enough to exit",
+    "Ranked on fundamentals (47/100) weighted 65%, technicals (69/100) 35%"
+   ],
+   "blended": 54.55,
+   "fund": 46.77,
+   "roe": 19.33,
+   "pe": 59.04,
+   "pe5y": 60.11
+  },
+  {
+   "symbol": "EICHERMOT",
+   "cmp": 8439.5,
+   "chg": 1.25,
+   "score": 68.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 64.3,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 8017.52,
+   "t1": 9283.45,
+   "t2": 9705.42,
+   "why": [
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 64 — in the healthy entry zone",
+    "ROE 24% — passed the quality gate",
+    "P/E 36 vs 5-year average 35 — richer than usual",
+    "Market cap Rs 209,474 Cr",
+    "Trades ~Rs 365 Cr/day — liquid enough to exit",
+    "Ranked on fundamentals (47/100) weighted 65%, technicals (68/100) 35%"
+   ],
+   "blended": 54.47,
+   "fund": 47.18,
+   "roe": 23.96,
+   "pe": 36.01,
+   "pe5y": 34.73
+  },
+  {
+   "symbol": "MRF",
+   "cmp": 131390.0,
+   "chg": 0.69,
+   "score": 68.0,
+   "signal": "🔵 WATCHLIST BUY",
+   "rsi": 59.1,
+   "pattern": "📉→📈 EMA Pullback",
+   "sl": 124820.5,
+   "t1": 144529.0,
+   "t2": 151098.5,
+   "why": [
+    "Chart pattern: 📉→📈 EMA Pullback",
+    "Trend: Strong Uptrend ↑↑",
+    "RSI 59 — in the healthy entry zone",
     "ROE 13% — passed the quality gate",
     "P/E 22 vs its own 5-year average of 32 — cheaper than usual",
     "Market cap Rs 55,112 Cr",
@@ -547,188 +726,28 @@
    "roe": 12.51,
    "pe": 22.36,
    "pe5y": 31.85
-  },
-  {
-   "symbol": "ENDURANCE",
-   "cmp": 2856.7,
-   "chg": -1.85,
-   "score": 67.0,
-   "signal": "🔵 WATCHLIST BUY",
-   "rsi": 59.0,
-   "pattern": "🏁 Bull Flag",
-   "sl": 2713.86,
-   "t1": 3142.37,
-   "t2": 3285.2,
-   "why": [
-    "Chart pattern: 🏁 Bull Flag",
-    "Trend: Strong Uptrend ↑↑",
-    "RSI 59 — in the healthy entry zone",
-    "ROE 15% — passed the quality gate",
-    "P/E 40 vs its own 5-year average of 42 — cheaper than usual",
-    "Market cap Rs 39,144 Cr",
-    "Trades ~Rs 85 Cr/day — liquid enough to exit",
-    "Ranked on fundamentals (47/100) weighted 65%, technicals (67/100) 35%"
-   ],
-   "blended": 53.81,
-   "fund": 46.7,
-   "roe": 14.87,
-   "pe": 39.76,
-   "pe5y": 42.36
-  },
-  {
-   "symbol": "ANTHEM",
-   "cmp": 1068.2,
-   "chg": -0.26,
-   "score": 63.0,
-   "signal": "🔵 WATCHLIST BUY",
-   "rsi": 62.1,
-   "pattern": "📈 Higher Lows",
-   "sl": 1014.79,
-   "t1": 1175.02,
-   "t2": 1228.43,
-   "why": [
-    "Chart pattern: 📈 Higher Lows",
-    "Trend: Strong Uptrend ↑↑",
-    "RSI 62 — in the healthy entry zone",
-    "ROE 22% — passed the quality gate",
-    "P/E 89 vs 5-year average 77 — richer than usual",
-    "Market cap Rs 52,607 Cr",
-    "Trades ~Rs 120 Cr/day — liquid enough to exit",
-    "Ranked on fundamentals (47/100) weighted 65%, technicals (63/100) 35%"
-   ],
-   "blended": 52.71,
-   "fund": 47.16,
-   "roe": 22.28,
-   "pe": 88.67,
-   "pe5y": 76.62
-  },
-  {
-   "symbol": "DIVISLAB",
-   "cmp": 12929.0,
-   "chg": 0.33,
-   "score": 63.0,
-   "signal": "🔵 WATCHLIST BUY",
-   "rsi": 68.6,
-   "pattern": "📈 Higher Lows",
-   "sl": 12282.55,
-   "t1": 14221.9,
-   "t2": 14868.35,
-   "why": [
-    "Chart pattern: 📈 Higher Lows",
-    "Trend: Strong Uptrend ↑↑",
-    "ROE 17% — passed the quality gate",
-    "P/E 81 vs 5-year average 67 — richer than usual",
-    "Market cap Rs 241,576 Cr",
-    "Trades ~Rs 697 Cr/day — liquid enough to exit",
-    "Ranked on fundamentals (47/100) weighted 65%, technicals (63/100) 35%"
-   ],
-   "blended": 52.4,
-   "fund": 46.69,
-   "roe": 16.53,
-   "pe": 81.09,
-   "pe5y": 67.46
-  },
-  {
-   "symbol": "BSE",
-   "cmp": 4251.0,
-   "chg": -1.42,
-   "score": 55.0,
-   "signal": "🟡 WEAK",
-   "rsi": 61.9,
-   "pattern": "No Pattern",
-   "sl": 4038.45,
-   "t1": 4676.1,
-   "t2": 4888.65,
-   "why": [
-    "Trend: Strong Uptrend ↑↑",
-    "RSI 62 — in the healthy entry zone",
-    "ROE 46% — passed the quality gate",
-    "P/E 49 vs its own 5-year average of 60 — cheaper than usual",
-    "Market cap Rs 139,080 Cr",
-    "Trades ~Rs 1,558 Cr/day — liquid enough to exit",
-    "Ranked on fundamentals (50/100) weighted 65%, technicals (55/100) 35%"
-   ],
-   "blended": 51.57,
-   "fund": 49.73,
-   "roe": 46.05,
-   "pe": 49.12,
-   "pe5y": 59.68
-  },
-  {
-   "symbol": "BELRISE",
-   "cmp": 294.64,
-   "chg": 3.47,
-   "score": 60.0,
-   "signal": "🔵 WATCHLIST BUY",
-   "rsi": 83.1,
-   "pattern": "📈 Higher Lows",
-   "sl": 279.91,
-   "t1": 324.1,
-   "t2": 338.84,
-   "why": [
-    "Chart pattern: 📈 Higher Lows",
-    "Trend: Strong Uptrend ↑↑",
-    "RSI 83 — overbought, may pull back first",
-    "ROE 13% — passed the quality gate",
-    "P/E 46 vs 5-year average 31 — richer than usual",
-    "Market cap Rs 22,908 Cr",
-    "Trades ~Rs 438 Cr/day — liquid enough to exit",
-    "Ranked on fundamentals (46/100) weighted 65%, technicals (60/100) 35%"
-   ],
-   "blended": 51.21,
-   "fund": 46.48,
-   "roe": 12.59,
-   "pe": 46.39,
-   "pe5y": 30.99
-  },
-  {
-   "symbol": "FORCEMOT",
-   "cmp": 26525.0,
-   "chg": -0.73,
-   "score": 53.0,
-   "signal": "🟡 WEAK",
-   "rsi": 80.4,
-   "pattern": "📈 Higher Lows",
-   "sl": 25198.75,
-   "t1": 29177.5,
-   "t2": 30503.75,
-   "why": [
-    "Chart pattern: 📈 Higher Lows",
-    "Trend: Strong Uptrend ↑↑",
-    "RSI 80 — overbought, may pull back first",
-    "ROE 26% — passed the quality gate",
-    "P/E 21 vs its own 5-year average of 30 — cheaper than usual",
-    "Market cap Rs 23,058 Cr",
-    "Trades ~Rs 403 Cr/day — liquid enough to exit",
-    "Ranked on fundamentals (49/100) weighted 65%, technicals (53/100) 35%"
-   ],
-   "blended": 50.66,
-   "fund": 49.39,
-   "roe": 26.09,
-   "pe": 20.96,
-   "pe5y": 29.69
   }
  ],
  "track_summary": {
   "F&O": {
-   "total": 48,
-   "closed": 26,
+   "total": 51,
+   "closed": 28,
    "open": 0,
-   "realized_avg": -2.23,
+   "realized_avg": -2.39,
    "unrealized_avg": null,
-   "win_rate": 15.38
+   "win_rate": 14.29
   },
   "Swing": {
-   "total": 39,
-   "closed": 18,
+   "total": 41,
+   "closed": 21,
    "open": 0,
-   "realized_avg": -3.06,
+   "realized_avg": -3.33,
    "unrealized_avg": null,
-   "win_rate": 11.11
+   "win_rate": 9.52
   },
   "Investment": {
-   "total": 7,
-   "closed": 5,
+   "total": 8,
+   "closed": 6,
    "open": 0,
    "realized_avg": -5.0,
    "unrealized_avg": null,
@@ -736,6 +755,120 @@
   }
  },
  "track_picks": [
+  {
+   "date": "2026-12-29",
+   "category": "F&O",
+   "symbol": "SONACOMS",
+   "side": "LONG",
+   "entry": 1005.0,
+   "sl": 954.75,
+   "t1": 1105.5,
+   "t2": 1155.75,
+   "score": 98.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false,
+   "current": null,
+   "days_held": 0
+  },
+  {
+   "date": "2026-12-29",
+   "category": "F&O",
+   "symbol": "JUBLFOOD",
+   "side": "SHORT",
+   "entry": 411.0,
+   "sl": 427.44,
+   "t1": 378.12,
+   "t2": 361.68,
+   "score": 83.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false,
+   "current": null,
+   "days_held": 0
+  },
+  {
+   "date": "2026-12-29",
+   "category": "F&O",
+   "symbol": "IDEA",
+   "side": "SHORT",
+   "entry": 10.74,
+   "sl": 11.17,
+   "t1": 9.88,
+   "t2": 9.45,
+   "score": 74.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false,
+   "current": null,
+   "days_held": 0
+  },
+  {
+   "date": "2026-12-29",
+   "category": "Swing",
+   "symbol": "ENDURANCE",
+   "side": "LONG",
+   "entry": 3000.5,
+   "sl": 2850.47,
+   "t1": 3300.55,
+   "t2": 3450.57,
+   "score": 70.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false,
+   "current": null,
+   "days_held": 0
+  },
+  {
+   "date": "2026-12-29",
+   "category": "Investment",
+   "symbol": "BSE",
+   "side": "LONG",
+   "entry": 4222.5,
+   "sl": 4011.38,
+   "t1": 4644.75,
+   "t2": 4855.88,
+   "score": 67.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false,
+   "current": null,
+   "days_held": 0
+  },
+  {
+   "date": "2026-12-29",
+   "category": "Swing",
+   "symbol": "ALKEM",
+   "side": "LONG",
+   "entry": 5319.0,
+   "sl": 5053.05,
+   "t1": 5850.9,
+   "t2": 6116.85,
+   "score": 70.0,
+   "status": "open",
+   "exit_date": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "pnl_pct": null,
+   "half_booked": false,
+   "current": null,
+   "days_held": 0
+  },
   {
    "date": "2026-12-28",
    "category": "Swing",
@@ -746,11 +879,11 @@
    "t1": 3190.0,
    "t2": 3335.0,
    "score": 85.0,
-   "status": "open",
-   "exit_date": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "pnl_pct": null,
+   "status": "closed",
+   "exit_date": "2026-12-28",
+   "exit_price": 2755.0,
+   "exit_reason": "Stop Loss",
+   "pnl_pct": -5.0,
    "half_booked": false,
    "current": null,
    "days_held": 0
@@ -772,7 +905,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 3
+   "days_held": 4
   },
   {
    "date": "2026-12-25",
@@ -791,7 +924,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 3
+   "days_held": 4
   },
   {
    "date": "2026-12-25",
@@ -810,7 +943,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 3
+   "days_held": 4
   },
   {
    "date": "2026-12-25",
@@ -829,7 +962,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 3
+   "days_held": 4
   },
   {
    "date": "2026-12-24",
@@ -841,11 +974,11 @@
    "t1": 1867.8,
    "t2": 1952.7,
    "score": 72.0,
-   "status": "open",
-   "exit_date": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "pnl_pct": null,
+   "status": "closed",
+   "exit_date": "2026-12-28",
+   "exit_price": 1613.1,
+   "exit_reason": "Stop Loss",
+   "pnl_pct": -5.0,
    "half_booked": false,
    "current": null,
    "days_held": 4
@@ -867,7 +1000,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 4
+   "days_held": 5
   },
   {
    "date": "2026-12-24",
@@ -886,7 +1019,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 4
+   "days_held": 5
   },
   {
    "date": "2026-12-24",
@@ -917,11 +1050,11 @@
    "t1": 28.54,
    "t2": 27.3,
    "score": 85.0,
-   "status": "open",
-   "exit_date": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "pnl_pct": null,
+   "status": "closed",
+   "exit_date": "2026-12-28",
+   "exit_price": 32.26,
+   "exit_reason": "Stop Loss",
+   "pnl_pct": -4.0,
    "half_booked": false,
    "current": null,
    "days_held": 5
@@ -943,7 +1076,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 5
+   "days_held": 6
   },
   {
    "date": "2026-12-23",
@@ -962,7 +1095,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 5
+   "days_held": 6
   },
   {
    "date": "2026-12-22",
@@ -1000,7 +1133,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 7
+   "days_held": 8
   },
   {
    "date": "2026-12-21",
@@ -1019,7 +1152,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 7
+   "days_held": 8
   },
   {
    "date": "2026-12-18",
@@ -1055,7 +1188,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 10
+   "days_held": 11
   },
   {
    "date": "2026-12-18",
@@ -1074,7 +1207,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 10
+   "days_held": 11
   },
   {
    "date": "2026-12-17",
@@ -1103,11 +1236,11 @@
    "t1": 35222.0,
    "t2": 36823.0,
    "score": 75.0,
-   "status": "open",
-   "exit_date": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "pnl_pct": null,
+   "status": "closed",
+   "exit_date": "2026-12-28",
+   "exit_price": 30419.0,
+   "exit_reason": "Stop Loss",
+   "pnl_pct": -5.0,
    "half_booked": false,
    "current": null,
    "days_held": 11
@@ -1146,7 +1279,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 11
+   "days_held": 12
   },
   {
    "date": "2026-12-16",
@@ -1165,7 +1298,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 12
+   "days_held": 13
   },
   {
    "date": "2026-12-16",
@@ -1203,7 +1336,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 12
+   "days_held": 13
   },
   {
    "date": "2026-12-16",
@@ -1222,7 +1355,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 12
+   "days_held": 13
   },
   {
    "date": "2026-12-16",
@@ -1241,7 +1374,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 12
+   "days_held": 13
   },
   {
    "date": "2026-12-15",
@@ -1260,7 +1393,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 13
+   "days_held": 14
   },
   {
    "date": "2026-12-15",
@@ -1296,7 +1429,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 13
+   "days_held": 14
   },
   {
    "date": "2026-12-15",
@@ -1315,7 +1448,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 13
+   "days_held": 14
   },
   {
    "date": "2026-12-15",
@@ -1351,7 +1484,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 16
+   "days_held": 17
   },
   {
    "date": "2026-12-12",
@@ -1370,7 +1503,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 16
+   "days_held": 17
   },
   {
    "date": "2026-12-12",
@@ -1406,7 +1539,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 16
+   "days_held": 17
   },
   {
    "date": "2026-12-11",
@@ -1444,7 +1577,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 17
+   "days_held": 18
   },
   {
    "date": "2026-12-11",
@@ -1482,7 +1615,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 17
+   "days_held": 18
   },
   {
    "date": "2026-12-10",
@@ -1520,7 +1653,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 18
+   "days_held": 19
   },
   {
    "date": "2026-12-10",
@@ -1596,7 +1729,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 18
+   "days_held": 19
   },
   {
    "date": "2026-12-09",
@@ -1615,7 +1748,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 19
+   "days_held": 20
   },
   {
    "date": "2026-12-09",
@@ -1691,7 +1824,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 24
+   "days_held": 25
   },
   {
    "date": "2026-12-04",
@@ -1746,7 +1879,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 25
+   "days_held": 26
   },
   {
    "date": "2026-12-03",
@@ -1782,7 +1915,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 26
+   "days_held": 27
   },
   {
    "date": "2026-12-02",
@@ -1849,11 +1982,11 @@
    "t1": 1298.0,
    "t2": 1357.0,
    "score": 70.0,
-   "status": "open",
-   "exit_date": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "pnl_pct": null,
+   "status": "closed",
+   "exit_date": "2026-12-28",
+   "exit_price": 1121.0,
+   "exit_reason": "Stop Loss",
+   "pnl_pct": -5.0,
    "half_booked": false,
    "current": null,
    "days_held": 27
@@ -1894,7 +2027,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 27
+   "days_held": 28
   },
   {
    "date": "2026-12-01",
@@ -1932,7 +2065,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 31
+   "days_held": 32
   },
   {
    "date": "2026-11-27",
@@ -1970,7 +2103,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 31
+   "days_held": 32
   },
   {
    "date": "2026-11-27",
@@ -1989,7 +2122,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 31
+   "days_held": 32
   },
   {
    "date": "2026-11-26",
@@ -2046,7 +2179,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 34
+   "days_held": 35
   },
   {
    "date": "2026-11-24",
@@ -2267,11 +2400,11 @@
    "t1": 1558.26,
    "t2": 1629.09,
    "score": 74.0,
-   "status": "open",
-   "exit_date": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "pnl_pct": null,
+   "status": "closed",
+   "exit_date": "2026-12-28",
+   "exit_price": 1345.77,
+   "exit_reason": "Stop Loss",
+   "pnl_pct": -5.0,
    "half_booked": false,
    "current": null,
    "days_held": 39
@@ -2293,7 +2426,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 39
+   "days_held": 40
   },
   {
    "date": "2026-11-18",
@@ -2312,7 +2445,7 @@
    "pnl_pct": null,
    "half_booked": false,
    "current": null,
-   "days_held": 40
+   "days_held": 41
   },
   {
    "date": "2026-11-18",
@@ -2483,7 +2616,7 @@
    "pnl_pct": null,
    "half_booked": true,
    "current": null,
-   "days_held": 42
+   "days_held": 43
   },
   {
    "date": "2026-11-16",
